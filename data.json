@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:30:56.635804+00:00",
+ "updated": "2026-12-31T21:13:33.804173+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -116,6 +116,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wSzEwM0J6WFAzWTZhdVFyZGdtbmNTU09FTTRHRVNaaGhEbWVZRVNqZjVIeHZVLWZIUGFlTGVNNEtna0Y2ZzZTTkptdUdXVnJMR0hCaTJaUXN2VVFSVGdLanNSX01janEzalZLSlIxaW51cXVtZ0E?oc=5"
+  },
+  {
+   "id": "KRX:0ee5a862e3",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "Korea eases delisting rules, expands tax incentives and plans KOSDAQ overhaul - Chosunbiz",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0pPWU1iS3d1dEU5YVJ6cTExaUI5dlRsclp4Vi1oWlFsc2pBalZKbmhuM254emtfdTlobW14UG5hVmtiUmhiU2plbm9Nc0xnX1lnZDNLaHFHN2lwLUVrZl8wNUdwbDg2bWVVdENwREl3M0FxTV9xYzF4eHEwSGJPVdIBlAFBVV95cUxPamdhTDdLNnQtRk9jUU16Vko0RzNNanhIYVFJYms5WlBqRGljNWlnRW94dE9mQmFqWVFOQUVQU3BlSGN1bjgybzJ5YzhtQVpwNndqVnlwcnNHVW85Znpid1d5TGpPZjI4dzcwLXJKOGFXVENpT284aWQxMkloRlVPZ3NINzJoWjVDYWVhWUkzVG1IXzNM?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -1726,6 +1736,7 @@
   "JPX:721A|À venir",
   "JPX:722A|À venir",
   "JPX:723A|À venir",
+  "KRX:0ee5a862e3|Presse",
   "KRX:2807b6a71d|Presse",
   "KRX:426edb72f4|Presse",
   "KRX:5af3739be1|Presse",
