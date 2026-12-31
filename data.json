@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T18:37:44.470100+00:00",
+ "updated": "2026-12-31T19:37:51.869813+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "64 résultats",
-  "Presse": "ERREUR : HTTPError"
+  "Presse": "24 résultats"
  },
  "items": [
   {
@@ -306,6 +306,26 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JzVDlyTGoxM1VXODUzYTZZMmZHang1bmpaR0VvNmpkc0JsVUZaeEVGX013dVhVSGVtRVAtejhHZzNpT213ZElCaThacHJFUnE0LTZiV3IzbFF4a2lnbjlkSEliOWxRWjBBcHVwclI5MUhBNkZGS3hLR3hOQnR4dXo0TTVDa2txS242SS1IRUxMY0FjcEc1NA?oc=5"
+  },
+  {
+   "id": "LSE:3a968bae3c",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "European IPOs shrink 16% to $14.9B as global listings double - Dealroom",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWptTVFNREdHQjQwVEdWMEhZeXFlSWRMM1l2WkM2NVM2WFJENVpaekdKNlFxTFN3NFBVUHRsN3lWb0NyNnJJT1VTVUlZX0tXdjVNc0RrYjhfNVVnV0poNDM1Zkl0WVdDMEdqcjlJZkVHdHRsZGpJY0c3UHR4ajlWZ3VNcG53M0Z6enFBRVd6X2lYSzhZVmFV?oc=5"
+  },
+  {
+   "id": "XETRA:26b21b8ccd",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Skanska Signs $57 Million Contract to Replace Market Street Bridge - Securities.io",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOTFEc2FIWEphc0NKM2RUa3JUbU9IbndxXzBxaktXQ2E4R0pSME13eDR4VXI5TGsxMHROc25VR0ZMRFZTdnBhOTNaSU0yNTRLeWRkXzVOSXQxYUhDOVdYb0tVZnJ6R0VZM09sWUtqLXVnMTh3ZGNBcVBvWW42bUZMc2tOdER0bG9Rb1JlRnFYV2dhNWRrSWkw?oc=5"
   },
   {
    "id": "JPX:711A",
@@ -1715,6 +1735,7 @@
   "KRX:d235a960dd|Presse",
   "KRX:eee1cbf38a|Presse",
   "LSE:1a01ca7710|Presse",
+  "LSE:3a968bae3c|Presse",
   "LSE:51af7d9ef0|Presse",
   "LSE:60daa2c4b3|Presse",
   "LSE:a43fdc1cc6|Presse",
@@ -1730,6 +1751,7 @@
   "SZSE:301685|À venir",
   "SZSE:301698|À venir",
   "SZSE:301700|À venir",
+  "XETRA:26b21b8ccd|Presse",
   "XETRA:2cefecb4e2|Presse",
   "XETRA:484cbdb71c|Presse",
   "XETRA:597921e3fe|Presse",
