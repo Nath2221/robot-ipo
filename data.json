@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:55:54.690433+00:00",
+ "updated": "2026-12-31T17:39:23.365051+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -296,6 +296,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YazZoeGhkYl9KMENHRTBUcmJUd3c0V1l2V0lPczdIRWloWVVXX3MtSU1iSExPYm9jdFlGN2w4SWRZZElaNmUyenJMYUJ5WU10ZE5QWXE2NVU?oc=5"
+  },
+  {
+   "id": "XETRA:484cbdb71c",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Benzinga Adds Nasdaq Private Market Data Through Distribution Deal - Securities.io",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JzVDlyTGoxM1VXODUzYTZZMmZHang1bmpaR0VvNmpkc0JsVUZaeEVGX013dVhVSGVtRVAtejhHZzNpT213ZElCaThacHJFUnE0LTZiV3IzbFF4a2lnbjlkSEliOWxRWjBBcHVwclI5MUhBNkZGS3hLR3hOQnR4dXo0TTVDa2txS242SS1IRUxMY0FjcEc1NA?oc=5"
   },
   {
    "id": "JPX:711A",
@@ -1721,6 +1731,7 @@
   "SZSE:301698|À venir",
   "SZSE:301700|À venir",
   "XETRA:2cefecb4e2|Presse",
+  "XETRA:484cbdb71c|Presse",
   "XETRA:597921e3fe|Presse",
   "XETRA:5e34c89dbd|Presse",
   "XETRA:62d1d2d520|Presse",
