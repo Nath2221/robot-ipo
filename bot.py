@@ -2,7 +2,8 @@ import datetime as dt, hashlib, json, math, os, re, sys, urllib.parse, urllib.re
 import xml.etree.ElementTree as ET
 
 TODAY = dt.date.today()
-UA = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+      "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9"}
 
 def get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read()
@@ -86,9 +87,13 @@ def fiche(x):
     return {k: info[k] for k in FIELDS if info.get(k) not in (None, "")}
 
 def notify(new):
+    # accepte aussi "ntfy.sh/nom" et les espaces copiés par erreur
+    topic = os.environ.get("NTFY_TOPIC", "").strip().rstrip("/").split("/")[-1]
+    if not re.fullmatch(r"[-_A-Za-z0-9]{1,64}", topic):
+        raise ValueError("secret NTFY_TOPIC " + ("invalide (lettres sans accent, chiffres, - ou _, 64 max)" if topic else "vide ou absent"))
     lines = [f"{x['exchange']} | {x['status']} | {x['name']} {x['date']}" for x in new[:15]]
     if len(new) > 15: lines.append(f"+ {len(new) - 15} autres sur le dashboard")
-    body = {"topic": os.environ["NTFY_TOPIC"], "title": f"{len(new)} nouveauté(s) IPO", "message": "\n".join(lines)[:3500]}
+    body = {"topic": topic, "title": f"{len(new)} nouveauté(s) IPO", "message": "\n".join(lines)[:3500]}
     if os.environ.get("DASHBOARD_URL"): body["click"] = os.environ["DASHBOARD_URL"]
     urllib.request.urlopen(urllib.request.Request("https://ntfy.sh", json.dumps(body).encode()), timeout=30)
 
@@ -110,8 +115,13 @@ def main():
         except Exception as e: print("fiche", x["id"], e)
     seen = set(old["seen"])
     new = [x for x in ordered if f"{x['id']}|{x['status']}" not in seen]
-    if new: notify(new)  # si l'envoi échoue, rien n'est sauvé : on réessaiera
-    seen |= {f"{x['id']}|{x['status']}" for x in ordered}
+    try:
+        if new: notify(new)
+        seen |= {f"{x['id']}|{x['status']}" for x in ordered}
+    except Exception as e:  # rien n'est marqué comme vu : l'envoi sera retenté
+        detail = e.read().decode()[:200] if hasattr(e, "read") else str(e)
+        sources["Notification"] = f"ERREUR : {detail}"
+        print("::error::Notification :", detail)
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(dict(updated=dt.datetime.now(dt.timezone.utc).isoformat(), sources=sources,
                        items=ordered, seen=sorted(seen)), f, ensure_ascii=False, indent=1, default=str)
