@@ -1,0 +1,33 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nouvelles cotations</title>
+<style>
+:root{--bg:#f3f6f7;--fg:#13283b;--line:#c5d2da;--card:#fff;--a:#00707a;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1f2e;--fg:#e4eef3;--line:#2d465a;--card:#172b3d;--a:#5fd0d6}}
+body{margin:0;padding:1rem;background:var(--bg);color:var(--fg);font:15px/1.45 "Avenir Next",system-ui,sans-serif}
+h1{font-size:2rem;margin:0;border-bottom:4px solid var(--a)}
+input,select,button{font:inherit;padding:.45rem;color:var(--fg);background:var(--card);border:1px solid var(--line)}
+.w{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:.55rem;border-bottom:1px solid var(--line);text-align:left}
+td button{border:0;padding:0;color:var(--a);text-align:left;cursor:pointer}
+dialog{background:var(--card);color:var(--fg);border:2px solid var(--a);max-width:36rem}
+dt{font-weight:600;margin-top:.5rem}dd{margin:0}a{color:var(--a)}
+</style>
+<h1>Nouvelles cotations</h1><p id="s">Chargement…</p>
+<p><select id="e" aria-label="Bourse"><option value="">Toutes les bourses</option></select>
+<select id="t" aria-label="Statut"><option value="">Tous les statuts</option><option>À venir</option><option>Coté</option><option>Dossier déposé</option><option>Presse</option></select>
+<input id="q" placeholder="Nom, ticker, secteur" aria-label="Recherche"></p>
+<div class="w"><table><thead><tr><th>Date<th>Bourse<th>Société ou titre<th>Statut<th>Prix IPO<th>Secteur</tr></thead><tbody id="b"></tbody></table></div>
+<dialog id="d"><div id="f"></div><form method="dialog"><button>Fermer</button></form></dialog>
+<script>
+const $=i=>document.getElementById(i),el=(t,x)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;return n};
+for(const x of "NYSE NASDAQ US SSE SZSE JPX ENX LSE XETRA KRX".split(" "))$("e").append(el("option",x));
+const src=location.hostname.endsWith("github.io")?`https://raw.githubusercontent.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}/main/data.json`:"data.json";
+let D={items:[],sources:{}};
+const big=v=>new Intl.NumberFormat("fr",{notation:"compact"}).format(v),pc=v=>(v*100).toFixed(1)+" %";
+const L={currentPrice:"Cours",currency:"Devise",marketCap:"Capitalisation",dividendRate:"Dividende par action",dividendYield:"Rendement",totalRevenue:"Chiffre d’affaires",revenueGrowth:"Croissance du CA",earningsGrowth:"Croissance des bénéfices",forwardPE:"PER prévisionnel",targetMeanPrice:"Objectif moyen des analystes",recommendationKey:"Avis des analystes",sector:"Secteur",industry:"Industrie",country:"Pays",website:"Site web",longBusinessSummary:"Activité"};
+function show(x){const l=el("dl");for(const[k,n]of Object.entries(L)){let v=(x.fiche||{})[k];if(v!=null&&(k=="marketCap"||k=="totalRevenue"))v=big(v);if(v!=null&&k.endsWith("Growth"))v=pc(v);if(v!=null&&k=="dividendYield")v=v+" %";l.append(el("dt",n),el("dd",v??"Non disponible"))}
+$("f").replaceChildren(el("h2",x.name),el("p",`${x.exchange} ${x.ticker}, ${x.status}, ${x.date}`),l);$("d").showModal()}
+function draw(){const q=$("q").value.toLowerCase();$("b").replaceChildren(...D.items.filter(x=>(!$("e").value||x.exchange==$("e").value)&&(!$("t").value||x.status==$("t").value)&&`${x.name} ${x.ticker} ${x.fiche?.sector||""}`.toLowerCase().includes(q)).map(x=>{const r=el("tr"),c=el("td");let n;if(x.url?.startsWith("http")){n=el("a",x.name);n.href=x.url;n.target="_blank";n.rel="noopener"}else{n=el("button",x.name);n.onclick=()=>show(x)}c.append(n);r.append(el("td",x.date),el("td",x.exchange),c,el("td",x.status),el("td",x.price),el("td",x.fiche?.sector||""));return r}))}
+async function load(){try{D=await(await fetch(src+"?"+Date.now(),{cache:"no-store"})).json();$("s").textContent=`Mis à jour le ${new Date(D.updated).toLocaleString("fr")}. `+Object.entries(D.sources).map(([k,v])=>`${k} : ${v}`).join(", ");draw()}catch{$("s").textContent="Données introuvables : lancez le robot une première fois dans l’onglet Actions de GitHub."}}
+for(const i of["e","t","q"])$(i).oninput=draw;load();setInterval(load,300000);
+</script></html>
