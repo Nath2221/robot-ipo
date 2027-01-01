@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T06:56:16.739406+00:00",
+ "updated": "2027-01-01T08:06:12.090667+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "ERREUR : HTTPError"
+  "Presse": "25 résultats"
  },
  "items": [
   {
@@ -66,6 +66,26 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zWjVTek9xUER4MzI4THpSZEpvT1RtUFVwMk1kZmlaMUJ1MXFYZnFfcEpUZl9GQmtfY1dpcnVINWhfd2Y4a05TTVNzVWtucUhKck9tSHFNY09vX0tDdk1XTnBBUUNXejZpWTFkUWU5Y0x3OXpIdFBJUnB0ZnY?oc=5"
+  },
+  {
+   "id": "LSE:98ff60c3c9",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "London Stock Exchange pins revival hopes on strong IPO pipeline - The Times",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVk3M1lpbjk5clpvT2w0WjhWTGVJbzY2cHR2eXoyUGJCNzVzZjMxaFJNeENkTzlrWGxFMHEtV29kdGZoei1wR2pHSDFMbGpaSDZfb1Y2cWM1NkFXYWo3ZmwxSFNMT2oxQ3FieFJrOTBIZXVmZXg2eHBGLVVTU0hwMHY3dG1pTElmZ1lEakJsTWplZ3FPeVNSUVNnRzN6MWRYajNCT2JB?oc=5"
+  },
+  {
+   "id": "KRX:06eb590f01",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "APR Joins the Rush as Money Flows Into Self-Photo Studios - Seoul Economic Daily",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUtEMm9ER0ZXRkRJNzFpTlM0bUJ4UjRJMThCNWVJMzk2TXBaN0x3WTUta1hvX2NlbnA1dUJFSFpsNkF6bFljckM5eE4tcnFJMXpYV2J6cEI5d1NLRHRld0JGN3pFRzRVQWtMYmdOMjk3YU9FWWR2SXhCNnJrNTVIV3VHakFKemVoSmJaXzBNMmNoYnBaVjNDREVkdXc?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -146,6 +166,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZW1YbWtUdjR0blVKUWN0OHFfQjhYeWprMi1halp4SUJRZFZoQ1kxTXJ1aUJ1a1ZoTVIxakRjcEVGWEx2dmp5bEowRVZxbjhxM1lTSkN2QmJQajhtb3NoTmpLRXZjLTg?oc=5"
+  },
+  {
+   "id": "XETRA:8b77fdd21c",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -1827,6 +1857,7 @@
   "JPX:721A|À venir",
   "JPX:722A|À venir",
   "JPX:723A|À venir",
+  "KRX:06eb590f01|Presse",
   "KRX:0ee5a862e3|Presse",
   "KRX:20ed86f006|Presse",
   "KRX:2807b6a71d|Presse",
@@ -1846,6 +1877,7 @@
   "LSE:51af7d9ef0|Presse",
   "LSE:60daa2c4b3|Presse",
   "LSE:8e23d8bdc4|Presse",
+  "LSE:98ff60c3c9|Presse",
   "LSE:a43fdc1cc6|Presse",
   "LSE:af0de4d41b|Presse",
   "LSE:c2b1e2cfb0|Presse",
@@ -1869,6 +1901,7 @@
   "XETRA:62d1d2d520|Presse",
   "XETRA:62de6ebd2c|Presse",
   "XETRA:674ebb4855|Presse",
+  "XETRA:8b77fdd21c|Presse",
   "XETRA:997ad5ccb1|Presse",
   "XETRA:ae2d3766da|Presse"
  ]
