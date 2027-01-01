@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T17:11:12.375483+00:00",
+ "updated": "2027-01-01T17:59:37.634775+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "24 résultats"
+  "Presse": "25 résultats"
  },
  "items": [
   {
@@ -88,16 +88,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUtEMm9ER0ZXRkRJNzFpTlM0bUJ4UjRJMThCNWVJMzk2TXBaN0x3WTUta1hvX2NlbnA1dUJFSFpsNkF6bFljckM5eE4tcnFJMXpYV2J6cEI5d1NLRHRld0JGN3pFRzRVQWtMYmdOMjk3YU9FWWR2SXhCNnJrNTVIV3VHakFKemVoSmJaXzBNMmNoYnBaVjNDREVkdXc?oc=5"
   },
   {
-   "id": "XETRA:8b77fdd21c",
-   "exchange": "XETRA",
-   "ticker": "",
-   "name": "META_TITLE_QUOTE - Yahoo Finance",
-   "date": "2027-01-01",
-   "price": "",
-   "status": "Presse",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
-  },
-  {
    "id": "LSE:fbbd6c7b48",
    "exchange": "LSE",
    "ticker": "",
@@ -116,6 +106,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDc2ZG1lSEktdm82RGMyZjY5MVJta1phUmZTZ3hRN2lxU2syN3VsM1NWS2kzSUxUY1pzdDNnbjNzM1prb0RYVVJ3eHIzR0kzejM3Z2hsbWhNTlJGTTVveG90M2NwaDR4OEFKQzM1YXFJUHNMajM4T0dOa3VUYzdQRGtDN2VFZTg2?oc=5"
+  },
+  {
+   "id": "XETRA:8b77fdd21c",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -236,6 +236,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UUks2TEhXVmhnYnpzWUN2azg2SkhNcGFKQTBZcm03cFRVTlVERlZDdVdUeHNjSDRpRnh3ZjhxNDdWZlFZS2xFMjRMM19HdTZWTjBWZHJCVkMxRG9QR2JWQzBodWE?oc=5"
+  },
+  {
+   "id": "XETRA:e4ac0c43c6",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Blueport Shareholders Approve $1.2 Billion SingAuto Merger - Securities.io",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHZsUHU5VDUtMGNKa2VrenU5SW5sc1dHTUt6MUk0UWJ4TDJHV3kxUlh0Y2xPUkxkeVR5Ml9KSERZVVpwTWVyZXVfeXZaVFZuLV9naEpZclNNMDVtQ3FsWjJBOE5lekRYLU1SWXktWmFvMVNOYkNFeGx3d2NsaklpTjYzU2R2dDQweE1VMw?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -366,6 +376,36 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbE5ranpDS1RnbkFMcXU1aVRNd0oyYVZoaTk1dkpoYnNtbnRwTmFteGtoZHNqWUQ0RW04MXZWM09ZQXd2RFpYRUZraU41NTJ0TmZ6b1ZzZWFRRnNoNWl0dFBUM3N1SmJMVVpLdmxoMWFkWTVoSk5ITUdwaEVmdF9aVXI3ZkFiMW9NemVJN193d1hYZkE0MmxIM3NR?oc=5"
+  },
+  {
+   "id": "XETRA:516d9a496c",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Real-Time Prices, Charts & News | Deutsche Börse: Xetra & Frankfurt - Deutsche Börse Group",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YcEhGeXZVeExwczNZZE5YcU54aWlVSE9WYWVMU3RrVVc3VXg2c2xZeW1NZm9OYktkNnltRVRad0NJMjZldWlhbUNRZw?oc=5"
+  },
+  {
+   "id": "XETRA:9216a6d9e8",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "CFTC-Registered Entities Barred From Listing War And Death Contracts - Securities.io",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjBQY0g2dWkwWXpwZjZlSVJrYmdIT293SVRKUnR4SDVHV215WXhDbzBYbU1EVEtxZ0RQZ3N5TFNRVFV5d190QUtlcDVzNjBRTnVKcUM5ZFAwSngwSTk1MDhqUjVfd3FlOHcwYUNraFRJaVBMOEd1clVkT1Y1X01DQmNZaUNYQk91SU5WNGIxZE1HUzBETkItX2FHYw?oc=5"
+  },
+  {
+   "id": "XETRA:210da3d482",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "American Industrial Technologies Agrees to $450 Million SPAC Merger - Securities.io",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0xiZE5QdmMzQjZkaGRiVlR1dXVyR2RteXVqcnZFMEtzLXVneFpGZzQzZFgtQjVlQm12eGZwTEgtUmZRVk5TZURlYS1LdHc2akUzY0htQzgwbXk1ZDZRTmhDN2Q2d0RrZXNlVTNaZ3hpcTBXTTFTYkxGOTJXdVdKb3MtdFdtcFRWWlhIcFhuSjBHZXM3VU9uaw?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -2022,10 +2062,12 @@
   "SZSE:301700|À venir",
   "XETRA:19ca66a7c1|Presse",
   "XETRA:1e786fda34|Presse",
+  "XETRA:210da3d482|Presse",
   "XETRA:26b21b8ccd|Presse",
   "XETRA:2cefecb4e2|Presse",
   "XETRA:3b6f671af5|Presse",
   "XETRA:484cbdb71c|Presse",
+  "XETRA:516d9a496c|Presse",
   "XETRA:597921e3fe|Presse",
   "XETRA:5df386519d|Presse",
   "XETRA:5e34c89dbd|Presse",
@@ -2033,8 +2075,10 @@
   "XETRA:62de6ebd2c|Presse",
   "XETRA:674ebb4855|Presse",
   "XETRA:8b77fdd21c|Presse",
+  "XETRA:9216a6d9e8|Presse",
   "XETRA:997ad5ccb1|Presse",
   "XETRA:ae2d3766da|Presse",
-  "XETRA:d07adb35b0|Presse"
+  "XETRA:d07adb35b0|Presse",
+  "XETRA:e4ac0c43c6|Presse"
  ]
 }
