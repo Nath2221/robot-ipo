@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T19:38:25.418480+00:00",
+ "updated": "2027-01-01T20:30:00.000468+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "25 résultats"
+  "Presse": "24 résultats"
  },
  "items": [
   {
@@ -106,16 +106,6 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDc2ZG1lSEktdm82RGMyZjY5MVJta1phUmZTZ3hRN2lxU2syN3VsM1NWS2kzSUxUY1pzdDNnbjNzM1prb0RYVVJ3eHIzR0kzejM3Z2hsbWhNTlJGTTVveG90M2NwaDR4OEFKQzM1YXFJUHNMajM4T0dOa3VUYzdQRGtDN2VFZTg2?oc=5"
-  },
-  {
-   "id": "XETRA:8b77fdd21c",
-   "exchange": "XETRA",
-   "ticker": "",
-   "name": "META_TITLE_QUOTE - Yahoo Finance",
-   "date": "2026-12-31",
-   "price": "",
-   "status": "Presse",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -246,6 +236,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHZsUHU5VDUtMGNKa2VrenU5SW5sc1dHTUt6MUk0UWJ4TDJHV3kxUlh0Y2xPUkxkeVR5Ml9KSERZVVpwTWVyZXVfeXZaVFZuLV9naEpZclNNMDVtQ3FsWjJBOE5lekRYLU1SWXktWmFvMVNOYkNFeGx3d2NsaklpTjYzU2R2dDQweE1VMw?oc=5"
+  },
+  {
+   "id": "XETRA:8b77fdd21c",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
