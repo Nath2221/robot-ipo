@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T00:52:23.555929+00:00",
+ "updated": "2027-01-01T01:58:27.215337+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "24 résultats"
+  "Presse": "25 résultats"
  },
  "items": [
   {
@@ -126,6 +126,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0pPWU1iS3d1dEU5YVJ6cTExaUI5dlRsclp4Vi1oWlFsc2pBalZKbmhuM254emtfdTlobW14UG5hVmtiUmhiU2plbm9Nc0xnX1lnZDNLaHFHN2lwLUVrZl8wNUdwbDg2bWVVdENwREl3M0FxTV9xYzF4eHEwSGJPVdIBlAFBVV95cUxPamdhTDdLNnQtRk9jUU16Vko0RzNNanhIYVFJYms5WlBqRGljNWlnRW94dE9mQmFqWVFOQUVQU3BlSGN1bjgybzJ5YzhtQVpwNndqVnlwcnNHVW85Znpid1d5TGpPZjI4dzcwLXJKOGFXVENpT284aWQxMkloRlVPZ3NINzJoWjVDYWVhWUkzVG1IXzNM?oc=5"
+  },
+  {
+   "id": "ENX:434939c9f0",
+   "exchange": "ENX",
+   "ticker": "",
+   "name": "Nasdaq, Inc. (GEM) News — EURONEXT:1NDAQ - TradingView",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZW1YbWtUdjR0blVKUWN0OHFfQjhYeWprMi1halp4SUJRZFZoQ1kxTXJ1aUJ1a1ZoTVIxakRjcEVGWEx2dmp5bEowRVZxbjhxM1lTSkN2QmJQajhtb3NoTmpLRXZjLTg?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -338,6 +348,26 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOTFEc2FIWEphc0NKM2RUa3JUbU9IbndxXzBxaktXQ2E4R0pSME13eDR4VXI5TGsxMHROc25VR0ZMRFZTdnBhOTNaSU0yNTRLeWRkXzVOSXQxYUhDOVdYb0tVZnJ6R0VZM09sWUtqLXVnMTh3ZGNBcVBvWW42bUZMc2tOdER0bG9Rb1JlRnFYV2dhNWRrSWkw?oc=5"
   },
   {
+   "id": "KRX:ca1baf133d",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "South Korea's KOSDAQ Sees Only 65 New Listings in 2026, Lowest in 12 Years as AI and Defense Overtake Biotech - BigGo Finance",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYdkk5TDJDMlQyMHF3RVJ0M19FUW42ck1HOWVFdlhIMjVtZklydlY0WGZHTTZDYVFzR2dKMzNLa2VBcGNrTTZFUkItUDBmb3RLUnhvTV9sUVZpcC1rMWdLazdrSGZhQy1JN0FaYnhzM3E4MTM3bWc?oc=5"
+  },
+  {
+   "id": "KRX:f0a4653221",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "South Korean Prosecutors Question HYBE Chairman Bang Si-hyuk Over Alleged 263.1 Billion Won Pre-IPO Private Equity Side Deal - HedgeCo.Net",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejlDZDByN2dTdi1rX1hqdXVaemZlVU9BZUVlYVRFSVJKMkdpVGRNeVg0QnpvUjQ3YVZ6QUhyU2s2SC1scWZpeVZGY2xweXdIc2NCQzhLVWkzWjdRZ0JpNVJ2OS1nM1dZemp1YldENURTOHJ1Q0k3d0h2eURvQ0ZwV1F3ZFIyR3l5YTlqZl9LUWVmbnNOaldmd0JqbDd0Y3VKTHhPbVM4UHNsTl9pSHVMa0dEM3Raa2c2Y1NodUFlS0dvV0hGV3Q0NE5aeFhhM3c0Wkx5b1VrbjY4N281ZDQ4ZzJQNFh2aGlCRlJiS19lTWVWVkJi?oc=5"
+  },
+  {
    "id": "JPX:711A",
    "exchange": "JPX",
    "ticker": "711A",
@@ -521,7 +551,7 @@
     "currency": "JPY",
     "marketCap": 13112399872,
     "dividendYield": 0.0,
-    "recommendationKey": "strong_buy",
+    "recommendationKey": "none",
     "sector": "Industrials",
     "industry": "Consulting Services",
     "country": "Japan",
@@ -1672,6 +1702,7 @@
   }
  ],
  "seen": [
+  "ENX:434939c9f0|Presse",
   "JPX:500A|Coté",
   "JPX:504A|Coté",
   "JPX:505A|Coté",
@@ -1743,8 +1774,10 @@
   "KRX:61646d0853|Presse",
   "KRX:6a2ed85c17|Presse",
   "KRX:bce326505e|Presse",
+  "KRX:ca1baf133d|Presse",
   "KRX:d235a960dd|Presse",
   "KRX:eee1cbf38a|Presse",
+  "KRX:f0a4653221|Presse",
   "LSE:1a01ca7710|Presse",
   "LSE:3a968bae3c|Presse",
   "LSE:51af7d9ef0|Presse",
