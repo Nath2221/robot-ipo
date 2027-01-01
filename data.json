@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:12:49.001436+00:00",
+ "updated": "2027-01-01T12:04:54.178186+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -196,6 +196,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0RITXNoQTN0RXhwa1lRZlB0SkVRZUF1b3FER1RlMzhaSmRRbFlGeW8yZzRjQTZZSnhQNGZnaktqS2kzYVFEaVdSWnJfZnIxSXJjNVdxYksyN1NvLXdiaDFQcDNveTJVbE5sdGJkTTJ5UldmMjJ6bnl2MVhJUG9neWhEdURiRmdlRElJMGJUUGc2d0xnSXJTUEhySDBLd2xmZTdlSHh3c1JiOVJRZnBIa2dTRUYwMU05SWV5UGMtdjQycDEzSE9PRm9VdjI4Rjlra1Zpdlh6ZGhieUx5aF9PV09wU0FiaDVwcFNyNXNsMmxDcWJ5?oc=5"
+  },
+  {
+   "id": "LSE:d038e15304",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "2027 could be the year UK capital markets turn around - City AM",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVdtME1oc0hic2JhZkdydUhaYk5FZzlPN1phVlNxM3ZfTEozWk9obVRFTTNnanZDd2J2cUNhbWlibjdCbnRBQmlzMVF0eFd6OVY2QWpjbnViVkM0bDFxV3hXZVBCOHNIMTFJYTFsRGZrc2RMaWlvVk13ZW15S0tKR3pmTQ?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -1934,6 +1944,7 @@
   "LSE:a43fdc1cc6|Presse",
   "LSE:af0de4d41b|Presse",
   "LSE:c2b1e2cfb0|Presse",
+  "LSE:d038e15304|Presse",
   "LSE:d43505c7ce|Presse",
   "LSE:dec961fba4|Presse",
   "LSE:f66137187d|Presse",
