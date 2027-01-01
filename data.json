@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:58:27.215337+00:00",
+ "updated": "2027-01-01T02:49:05.212245+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -218,6 +218,16 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVNEdWZxQ0lZOWdxcVFSbnUzNVBzV09oUlluNW9OaWJpY3FkVzhDNTZadm03TFp2dVJ2MExGUzFsYTNlbXZjSGlPSXJjaGt6NWlNVXA1ZDk3WldSb0tydzR4dVM0eHBrYlhiNUhrOXpZNEhCUFZGcDVvTE02YjNGZmpYVDhEbEtBd0E?oc=5"
   },
   {
+   "id": "KRX:20ed86f006",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "IPO slump hits underwriters hard, with KB Securities and Mirae Asset Securities taking blows - 뉴스톱",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HaUlsQm9mSmxsUHFiTUs3UmR1dnVwcW43enNkanNHbTJPaTdmeXZuZDlnT1RxdGhfQkxjdE85bDBiWkFCZjBERzVNTGxOcFZtNXM4ZUxETEpZWFRuN0E?oc=5"
+  },
+  {
    "id": "XETRA:62d1d2d520",
    "exchange": "XETRA",
    "ticker": "",
@@ -366,6 +376,26 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejlDZDByN2dTdi1rX1hqdXVaemZlVU9BZUVlYVRFSVJKMkdpVGRNeVg0QnpvUjQ3YVZ6QUhyU2s2SC1scWZpeVZGY2xweXdIc2NCQzhLVWkzWjdRZ0JpNVJ2OS1nM1dZemp1YldENURTOHJ1Q0k3d0h2eURvQ0ZwV1F3ZFIyR3l5YTlqZl9LUWVmbnNOaldmd0JqbDd0Y3VKTHhPbVM4UHNsTl9pSHVMa0dEM3Raa2c2Y1NodUFlS0dvV0hGV3Q0NE5aeFhhM3c0Wkx5b1VrbjY4N281ZDQ4ZzJQNFh2aGlCRlJiS19lTWVWVkJi?oc=5"
+  },
+  {
+   "id": "LSE:d43505c7ce",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "European IPOs buck global trend to shrink in 2026 - Financial Times",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOckZGaWtycTdrNHJYWjhDa3lEVzROdWdGV1hNWEg4eXJPd0laMzcyaF8yM3haRDdKbjZhVWFhbnMtWU9haXg4Vlc1OERtZTRCdG5xdmIxWHU4dWJqMkhJV2Z4MC1pVkp5bVJ1MFRYNzlsTzdVRGktVkozTmhjbHlwMG5xZno?oc=5"
+  },
+  {
+   "id": "XETRA:19ca66a7c1",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "HTX Pools Two Tron Inc. Stock Tokens Into One Order Book - Securities.io",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT05UVzBNY0gtZl96RHMyMUNvcHhGNVhkVVRQSEhKbFNiQjZPSTBxRzdVWHFPcmJKd0RQYl9RTDF2ai1OYTlpcmRPeUhUM2dwSXlHY0tXX1NvcjdDLXIwNUduckJvSnFNaHNZbXJOZ3Zua1Y3Nm5jSVhyMllUYVd0RkhralpDZGduTlE?oc=5"
   },
   {
    "id": "JPX:711A",
@@ -1768,6 +1798,7 @@
   "JPX:722A|À venir",
   "JPX:723A|À venir",
   "KRX:0ee5a862e3|Presse",
+  "KRX:20ed86f006|Presse",
   "KRX:2807b6a71d|Presse",
   "KRX:426edb72f4|Presse",
   "KRX:5af3739be1|Presse",
@@ -1785,6 +1816,7 @@
   "LSE:a43fdc1cc6|Presse",
   "LSE:af0de4d41b|Presse",
   "LSE:c2b1e2cfb0|Presse",
+  "LSE:d43505c7ce|Presse",
   "LSE:dec961fba4|Presse",
   "LSE:f66137187d|Presse",
   "SSE:603295|À venir",
@@ -1795,6 +1827,7 @@
   "SZSE:301685|À venir",
   "SZSE:301698|À venir",
   "SZSE:301700|À venir",
+  "XETRA:19ca66a7c1|Presse",
   "XETRA:26b21b8ccd|Presse",
   "XETRA:2cefecb4e2|Presse",
   "XETRA:484cbdb71c|Presse",
