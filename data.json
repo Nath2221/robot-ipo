@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T22:01:30.857537+00:00",
+ "updated": "2027-01-01T23:00:55.213113+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "ERREUR : HTTPError"
+  "Presse": "23 résultats"
  },
  "items": [
   {
@@ -106,6 +106,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDc2ZG1lSEktdm82RGMyZjY5MVJta1phUmZTZ3hRN2lxU2syN3VsM1NWS2kzSUxUY1pzdDNnbjNzM1prb0RYVVJ3eHIzR0kzejM3Z2hsbWhNTlJGTTVveG90M2NwaDR4OEFKQzM1YXFJUHNMajM4T0dOa3VUYzdQRGtDN2VFZTg2?oc=5"
+  },
+  {
+   "id": "KRX:317c790168",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "South Korea's KOSPI Ends Year at 5,177.80 After Supply-Demand Battle; Funds Rotate From Semiconductors to Biotech, Battery Stocks - BigGo Finance",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sOHBRdGl2WEN2bG1wUG9sU1l5WTljb3dNZzBZLUxsRlp3d2VCWFhTUWh2MFN6NlBIRTR1ZXpjS3k1RGUzS2wySkNGam4yQ3VfZnBlWHg5U1BTRXEwZmppYlNkd3ctWF94S1BaQ0lHMndEeFVtckE?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -416,6 +426,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDlrVDhlcjIzS1ZlcHZCRUd4T0dSbXlZVjRNcjJXTTQxMW9GdGc1UE9hYVlud0VMV1haOTE2MUo1bGtRa0dKRDlyU1BPcGxEaXR2SXNtcnRJbjZlVVZhT0FnWGVyQkxzTEZWNXkza2VTWXdRY043bDJFZkVDZmpSatIBlAFBVV95cUxQX3VUdFhkcG94V3psX0tXVmF1Q0VDc25Td1phc25UX2JCWnBHMUZnQklFcVN6NmFfTnhaRFVBRTVpeWUtdE1GVExqUk5fN21vR1lCUVh4YkJ4UHM2RnRvalBZUjMwV2kzRndTSEpFWnhvQzNhYlUtNnFEdVpBeXBoTkVhdWhGdGp1ZkV4cG1ZOU5ZZjRt?oc=5"
+  },
+  {
+   "id": "KRX:11802e1595",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "South Korea's KOSPI gains as investors ignore US strikes on Cuba - Yahoo Finance",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkNPUUdwRzBTaGRDNjhDaXY1ZUpFTVBRQXRoUTBXNzl1SzZOU053elpTMGlXeVNBdjU2b2N1WUdETk9abndpNDdaMzg3SEZnZ01WeWgxRDJsWlZyd1JqV09qcWlfRDhZcFNTYUdpb1NGSFc3Rl9fR0pobloyWlhsRVktTDYtdWNZYTRpaV9hS1lJV1RTaG9CTnZvcFdUbXI4NmhOd2d1V3A2UQ?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -2029,9 +2049,11 @@
   "JPX:723A|À venir",
   "KRX:06eb590f01|Presse",
   "KRX:0ee5a862e3|Presse",
+  "KRX:11802e1595|Presse",
   "KRX:20ed86f006|Presse",
   "KRX:26d129c66d|Presse",
   "KRX:2807b6a71d|Presse",
+  "KRX:317c790168|Presse",
   "KRX:333daeb0ec|Presse",
   "KRX:4159bdc3be|Presse",
   "KRX:426edb72f4|Presse",
