@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:04:54.178186+00:00",
+ "updated": "2027-01-01T13:29:16.158566+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -96,6 +96,26 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+  },
+  {
+   "id": "LSE:fbbd6c7b48",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "Thomas Gardner - Founder and former CEO, Omeza - yespress.io",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0X3JHRkxOR05rVUotTTl1cmlPamVvaUNPa01VemNleG1rNWRjVzd5c0RybU5rYWI5OG9qVmZCcUhCZWZJcmRJdHh3?oc=5"
+  },
+  {
+   "id": "KRX:f044155aec",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "Government Shifts to Equity Investment for R&D Recovery - 조선일보",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDc2ZG1lSEktdm82RGMyZjY5MVJta1phUmZTZ3hRN2lxU2syN3VsM1NWS2kzSUxUY1pzdDNnbjNzM1prb0RYVVJ3eHIzR0kzejM3Z2hsbWhNTlJGTTVveG90M2NwaDR4OEFKQzM1YXFJUHNMajM4T0dOa3VUYzdQRGtDN2VFZTg2?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -516,6 +536,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3hDVXk3MjBoTEpmb1Vxb3RrOV9JbF93dDRkQTAzNWxHaTV2OUNIVXh5c1QtWkRTVjJUREtibkpFX1ZSZ3FKMDc1S3oySkJGNjc2TTFMcFVRbExnUVR3UWExSW95UmxUWEw2LVRqVHpvYlFqQ1lWMlJmQ21SX0VDQ0NhSGIwNVZfc3JfZk1LNjIwWWlCazFB?oc=5"
+  },
+  {
+   "id": "XETRA:5df386519d",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Orrön Energy Converts German Grid Offers Into 4 GW of Secured Capacity - Securities.io",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0FSRHpwcXVrMWRmMk8td0dRdXdRd2ZUNlBoR3Q4WGR0UTdqdVE1WGFwYnA4TTlVOGt1LXE2cWU0MXp4VnBTV2dieHpiNF9Ob1ZLYl90MzBDNVJmUURuNk1Kb1ZLcHU4UDJGVkFodjZmNGo1WEhWNDlKVEhrSGZSQnJqZHdKYld5N0JvSlNuY0JHcFd3SkhKbFRraS1XZw?oc=5"
   },
   {
    "id": "JPX:711A",
@@ -1934,6 +1964,7 @@
   "KRX:ca1baf133d|Presse",
   "KRX:d235a960dd|Presse",
   "KRX:eee1cbf38a|Presse",
+  "KRX:f044155aec|Presse",
   "KRX:f0a4653221|Presse",
   "LSE:1a01ca7710|Presse",
   "LSE:3a968bae3c|Presse",
@@ -1948,6 +1979,7 @@
   "LSE:d43505c7ce|Presse",
   "LSE:dec961fba4|Presse",
   "LSE:f66137187d|Presse",
+  "LSE:fbbd6c7b48|Presse",
   "SSE:603295|À venir",
   "SSE:688815|À venir",
   "SSE:688845|À venir",
@@ -1963,6 +1995,7 @@
   "XETRA:3b6f671af5|Presse",
   "XETRA:484cbdb71c|Presse",
   "XETRA:597921e3fe|Presse",
+  "XETRA:5df386519d|Presse",
   "XETRA:5e34c89dbd|Presse",
   "XETRA:62d1d2d520|Presse",
   "XETRA:62de6ebd2c|Presse",
