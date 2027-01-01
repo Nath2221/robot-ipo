@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T02:49:05.212245+00:00",
+ "updated": "2027-01-01T03:49:00.884213+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "25 résultats"
+  "Presse": "24 résultats"
  },
  "items": [
   {
@@ -226,6 +226,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HaUlsQm9mSmxsUHFiTUs3UmR1dnVwcW43enNkanNHbTJPaTdmeXZuZDlnT1RxdGhfQkxjdE85bDBiWkFCZjBERzVNTGxOcFZtNXM4ZUxETEpZWFRuN0E?oc=5"
+  },
+  {
+   "id": "KRX:9edc75ecee",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "KOSPI Rises 22.9%, Leads G20 in Gains, Down 43% From Peak, It Feels Like a Crash - 파이낸셜뉴스",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QMVZPUWFWSXN2TFRZLU5iMXVDS3NEVmptYkJOQUd5M0xyNjlEcDNVU2NMU282T1EzQXpEbGNfcFk1NWw4enJvZm5teHBOVnJqVF8wWThNS28?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -1804,6 +1814,7 @@
   "KRX:5af3739be1|Presse",
   "KRX:61646d0853|Presse",
   "KRX:6a2ed85c17|Presse",
+  "KRX:9edc75ecee|Presse",
   "KRX:bce326505e|Presse",
   "KRX:ca1baf133d|Presse",
   "KRX:d235a960dd|Presse",
