@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T15:17:19.620648+00:00",
+ "updated": "2027-01-01T16:14:27.399208+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "ERREUR : HTTPError"
+  "Presse": "24 résultats"
  },
  "items": [
   {
@@ -228,6 +228,16 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVdtME1oc0hic2JhZkdydUhaYk5FZzlPN1phVlNxM3ZfTEozWk9obVRFTTNnanZDd2J2cUNhbWlibjdCbnRBQmlzMVF0eFd6OVY2QWpjbnViVkM0bDFxV3hXZVBCOHNIMTFJYTFsRGZrc2RMaWlvVk13ZW15S0tKR3pmTQ?oc=5"
   },
   {
+   "id": "KRX:26d129c66d",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "[Editorial] KOSPI Trading Value Nearly Triples, Yet Corporate Financing Lags - 아시아경제",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UUks2TEhXVmhnYnpzWUN2azg2SkhNcGFKQTBZcm03cFRVTlVERlZDdVdUeHNjSDRpRnh3ZjhxNDdWZlFZS2xFMjRMM19HdTZWTjBWZHJCVkMxRG9QR2JWQzBodWE?oc=5"
+  },
+  {
    "id": "LSE:af0de4d41b",
    "exchange": "LSE",
    "ticker": "",
@@ -336,6 +346,26 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUExMb2hDZU9pU19ZMDhINy1YX3dUZ0V1QzU2c25UeEJnUzVpRnJiZ1M0Q3VIbUo4T0t6YV9wVllFcWUxSEFsMVJoRHpIcHZlekJPbldpLTVIZkNIbzZxS2UyX2tLNEpRc0tOOG5NMGhpTDgzQ0IyeGEzSE1oYV9WOEV2T3lVQUNrUFJPZjBGSC1MamhNaFN4cHl0WnJwY0JScm5HMDdmdmJ6ZnZFVUFOcS1DN3JkTllqWF8yVEVXNmQyV0NacHkyanY1UzI3QXd0cGMxYy05ZGNOcm45UUd3Vk9SSkVhbnc?oc=5"
+  },
+  {
+   "id": "LSE:357a787d96",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "US House Panel Accuses Chinese Officials Of Facilitating IPO Fraud - IndiaWest",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFJOQ1BlSzBKcWNGYUZrZEVfelRhUy0xcm5JUS15YmZheW94NndBQ0pEcUNpbGV4bVpINVc2a1BSeXN0dkVCUF9XUzlGWndMLVk0bGwwUTc5Y2F3eTFxZHRDU2J3LXAwb0pmQnVpRFJIamszM2dZQ2tQb01USHpuRXJlOS1QOW9mYmdWSmlBT1FNREE?oc=5"
+  },
+  {
+   "id": "XETRA:d07adb35b0",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Al Mouj Muscat Marks 20 Years With US$332 Million in Property Sales - Securities.io",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbE5ranpDS1RnbkFMcXU1aVRNd0oyYVZoaTk1dkpoYnNtbnRwTmFteGtoZHNqWUQ0RW04MXZWM09ZQXd2RFpYRUZraU41NTJ0TmZ6b1ZzZWFRRnNoNWl0dFBUM3N1SmJMVVpLdmxoMWFkWTVoSk5ITUdwaEVmdF9aVXI3ZkFiMW9NemVJN193d1hYZkE0MmxIM3NR?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -1950,6 +1980,7 @@
   "KRX:06eb590f01|Presse",
   "KRX:0ee5a862e3|Presse",
   "KRX:20ed86f006|Presse",
+  "KRX:26d129c66d|Presse",
   "KRX:2807b6a71d|Presse",
   "KRX:333daeb0ec|Presse",
   "KRX:4159bdc3be|Presse",
@@ -1967,6 +1998,7 @@
   "KRX:f044155aec|Presse",
   "KRX:f0a4653221|Presse",
   "LSE:1a01ca7710|Presse",
+  "LSE:357a787d96|Presse",
   "LSE:3a968bae3c|Presse",
   "LSE:51af7d9ef0|Presse",
   "LSE:60daa2c4b3|Presse",
@@ -2002,6 +2034,7 @@
   "XETRA:674ebb4855|Presse",
   "XETRA:8b77fdd21c|Presse",
   "XETRA:997ad5ccb1|Presse",
-  "XETRA:ae2d3766da|Presse"
+  "XETRA:ae2d3766da|Presse",
+  "XETRA:d07adb35b0|Presse"
  ]
 }
