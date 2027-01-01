@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:06:12.090667+00:00",
+ "updated": "2027-01-01T09:17:40.754226+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -88,6 +88,16 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUtEMm9ER0ZXRkRJNzFpTlM0bUJ4UjRJMThCNWVJMzk2TXBaN0x3WTUta1hvX2NlbnA1dUJFSFpsNkF6bFljckM5eE4tcnFJMXpYV2J6cEI5d1NLRHRld0JGN3pFRzRVQWtMYmdOMjk3YU9FWWR2SXhCNnJrNTVIV3VHakFKemVoSmJaXzBNMmNoYnBaVjNDREVkdXc?oc=5"
   },
   {
+   "id": "XETRA:8b77fdd21c",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+  },
+  {
    "id": "LSE:1a01ca7710",
    "exchange": "LSE",
    "ticker": "",
@@ -168,14 +178,24 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZW1YbWtUdjR0blVKUWN0OHFfQjhYeWprMi1halp4SUJRZFZoQ1kxTXJ1aUJ1a1ZoTVIxakRjcEVGWEx2dmp5bEowRVZxbjhxM1lTSkN2QmJQajhtb3NoTmpLRXZjLTg?oc=5"
   },
   {
-   "id": "XETRA:8b77fdd21c",
-   "exchange": "XETRA",
+   "id": "KRX:8794370fa0",
+   "exchange": "KRX",
    "ticker": "",
-   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "name": "KOSDAQ Transitional Measures Set for January 1, 2027 Listing-Rule Amendments - The Globe and Mail",
    "date": "2026-12-31",
    "price": "",
    "status": "Presse",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdzBIc1BoTDYySUJRNWxEaW1xdG5uN1BVR0w4YVFiZ01SNWE5SlQwbXV0SGttTEFMR0tPV2lTRTFkYml1Qlh1eXpEUE5zSk1JWlFnZXFyRm5LZVAtTE9LZE1SZUIyd25nblRtdUN0TFhPaFlHYk9NQmNWa2VtNkVScUpJOFVZOUl2b21ZS3VGdVIzS3VaZEdpVVNrM0J0RWh1cTBLaTZfMTU1TXRzVTFsblZjVHVWNnVybjJaS3hsUmQ4RTVJQzF4SFRoNU9aNDZ0TWtJYlhiOUVyOUxtNUlBQXBzM3dKMzZDUUNheg?oc=5"
+  },
+  {
+   "id": "KRX:4159bdc3be",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "Plasmapp Announces Transitional Measures Following KOSDAQ Listing Rule Amendments - The Globe and Mail",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0RITXNoQTN0RXhwa1lRZlB0SkVRZUF1b3FER1RlMzhaSmRRbFlGeW8yZzRjQTZZSnhQNGZnaktqS2kzYVFEaVdSWnJfZnIxSXJjNVdxYksyN1NvLXdiaDFQcDNveTJVbE5sdGJkTTJ5UldmMjJ6bnl2MVhJUG9neWhEdURiRmdlRElJMGJUUGc2d0xnSXJTUEhySDBLd2xmZTdlSHh3c1JiOVJRZnBIa2dTRUYwMU05SWV5UGMtdjQycDEzSE9PRm9VdjI4Rjlra1Zpdlh6ZGhieUx5aF9PV09wU0FiaDVwcFNyNXNsMmxDcWJ5?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -276,6 +296,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QMVZPUWFWSXN2TFRZLU5iMXVDS3NEVmptYkJOQUd5M0xyNjlEcDNVU2NMU282T1EzQXpEbGNfcFk1NWw4enJvZm5teHBOVnJqVF8wWThNS28?oc=5"
+  },
+  {
+   "id": "KRX:333daeb0ec",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "Hydro Lithium Inc Announces KOSDAQ Listing-Regulation Transitional Measures Effective January 1, 2027 - TipRanks",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUExMb2hDZU9pU19ZMDhINy1YX3dUZ0V1QzU2c25UeEJnUzVpRnJiZ1M0Q3VIbUo4T0t6YV9wVllFcWUxSEFsMVJoRHpIcHZlekJPbldpLTVIZkNIbzZxS2UyX2tLNEpRc0tOOG5NMGhpTDgzQ0IyeGEzSE1oYV9WOEV2T3lVQUNrUFJPZjBGSC1MamhNaFN4cHl0WnJwY0JScm5HMDdmdmJ6ZnZFVUFOcS1DN3JkTllqWF8yVEVXNmQyV0NacHkyanY1UzI3QXd0cGMxYy05ZGNOcm45UUd3Vk9SSkVhbnc?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -456,6 +486,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3hweVp3eVJBXzVtWWU4ZEdMREJRamFWT3BVX3NwY0Y2MWRhYVB3LVBFOGExTmdGd1dmSFFhOUxocFVYMFJTR3dmSWFzQmFUUWl6YnhCSHJiQzRwMmJwQkZlYTN0c0pGYS03cGwyR2ZvSkN3eS01RTd1VHFHY1FtbGJXenY2QzlXNmEtVjdWa1VwclFKbEUxLTVreHdHMGV0TUxUcXR3WHNOSTFtUUVPbUQxbUNuMjlzZGc?oc=5"
+  },
+  {
+   "id": "XETRA:1e786fda34",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Steward Partners Adds About $8.5 Billion Across 17 Advisor Teams - Securities.io",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTU9IazNaYVlmdldsRUFfaDRoOFhGWnBnbWRqVGV5SVhybkRFa1N1VWkzQlI3NHpROXNkVXZVUjI0U2djSnFOcjd6ZER6VkViV2VxMUdTSDE5cy15UlQwLUxQTmxnUjRqX3pTUmY0TUtkRjNzbHFrdk5vZk9QX3ZyRjFPSGJDU050MjVWUjFwOXRPYnpl?oc=5"
   },
   {
    "id": "JPX:711A",
@@ -1861,11 +1901,14 @@
   "KRX:0ee5a862e3|Presse",
   "KRX:20ed86f006|Presse",
   "KRX:2807b6a71d|Presse",
+  "KRX:333daeb0ec|Presse",
+  "KRX:4159bdc3be|Presse",
   "KRX:426edb72f4|Presse",
   "KRX:478d57b2f6|Presse",
   "KRX:5af3739be1|Presse",
   "KRX:61646d0853|Presse",
   "KRX:6a2ed85c17|Presse",
+  "KRX:8794370fa0|Presse",
   "KRX:9edc75ecee|Presse",
   "KRX:bce326505e|Presse",
   "KRX:ca1baf133d|Presse",
@@ -1893,6 +1936,7 @@
   "SZSE:301698|À venir",
   "SZSE:301700|À venir",
   "XETRA:19ca66a7c1|Presse",
+  "XETRA:1e786fda34|Presse",
   "XETRA:26b21b8ccd|Presse",
   "XETRA:2cefecb4e2|Presse",
   "XETRA:484cbdb71c|Presse",
