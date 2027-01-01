@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:43:23.598776+00:00",
+ "updated": "2027-01-01T19:38:25.418480+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -406,6 +406,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0xiZE5QdmMzQjZkaGRiVlR1dXVyR2RteXVqcnZFMEtzLXVneFpGZzQzZFgtQjVlQm12eGZwTEgtUmZRVk5TZURlYS1LdHc2akUzY0htQzgwbXk1ZDZRTmhDN2Q2d0RrZXNlVTNaZ3hpcTBXTTFTYkxGOTJXdVdKb3MtdFdtcFRWWlhIcFhuSjBHZXM3VU9uaw?oc=5"
+  },
+  {
+   "id": "KRX:86908b7fa5",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "Genon shares surge 526% from IPO price over 4 trading days - Chosunbiz",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDlrVDhlcjIzS1ZlcHZCRUd4T0dSbXlZVjRNcjJXTTQxMW9GdGc1UE9hYVlud0VMV1haOTE2MUo1bGtRa0dKRDlyU1BPcGxEaXR2SXNtcnRJbjZlVVZhT0FnWGVyQkxzTEZWNXkza2VTWXdRY043bDJFZkVDZmpSatIBlAFBVV95cUxQX3VUdFhkcG94V3psX0tXVmF1Q0VDc25Td1phc25UX2JCWnBHMUZnQklFcVN6NmFfTnhaRFVBRTVpeWUtdE1GVExqUk5fN21vR1lCUVh4YkJ4UHM2RnRvalBZUjMwV2kzRndTSEpFWnhvQzNhYlUtNnFEdVpBeXBoTkVhdWhGdGp1ZkV4cG1ZOU5ZZjRt?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -2029,6 +2039,7 @@
   "KRX:5af3739be1|Presse",
   "KRX:61646d0853|Presse",
   "KRX:6a2ed85c17|Presse",
+  "KRX:86908b7fa5|Presse",
   "KRX:8794370fa0|Presse",
   "KRX:9edc75ecee|Presse",
   "KRX:bce326505e|Presse",
