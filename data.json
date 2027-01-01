@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:16:51.508168+00:00",
+ "updated": "2027-01-01T11:12:49.001436+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -496,6 +496,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTU9IazNaYVlmdldsRUFfaDRoOFhGWnBnbWRqVGV5SVhybkRFa1N1VWkzQlI3NHpROXNkVXZVUjI0U2djSnFOcjd6ZER6VkViV2VxMUdTSDE5cy15UlQwLUxQTmxnUjRqX3pTUmY0TUtkRjNzbHFrdk5vZk9QX3ZyRjFPSGJDU050MjVWUjFwOXRPYnpl?oc=5"
+  },
+  {
+   "id": "XETRA:3b6f671af5",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Criteo Shareholders Approve Merger for Planned US Redomiciliation - Securities.io",
+   "date": "2026-12-29",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3hDVXk3MjBoTEpmb1Vxb3RrOV9JbF93dDRkQTAzNWxHaTV2OUNIVXh5c1QtWkRTVjJUREtibkpFX1ZSZ3FKMDc1S3oySkJGNjc2TTFMcFVRbExnUVR3UWExSW95UmxUWEw2LVRqVHpvYlFqQ1lWMlJmQ21SX0VDQ0NhSGIwNVZfc3JfZk1LNjIwWWlCazFB?oc=5"
   },
   {
    "id": "JPX:711A",
@@ -1939,6 +1949,7 @@
   "XETRA:1e786fda34|Presse",
   "XETRA:26b21b8ccd|Presse",
   "XETRA:2cefecb4e2|Presse",
+  "XETRA:3b6f671af5|Presse",
   "XETRA:484cbdb71c|Presse",
   "XETRA:597921e3fe|Presse",
   "XETRA:5e34c89dbd|Presse",
