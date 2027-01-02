@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T07:45:54.374962+00:00",
+ "updated": "2027-01-02T08:36:29.025095+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "22 résultats"
+  "Presse": "21 résultats"
  },
  "items": [
   {
@@ -61,7 +61,7 @@
    "id": "KRX:4ba99423c7",
    "exchange": "KRX",
    "ticker": "",
-   "name": "Korean Stock Market Not a Bubble, U.S. Market Bubble Probability Over 70% - 조선일보",
+   "name": "KOSPI Plunge Not a Bubble, but U.S. Market Bubble Probability Exceeds 70% - 조선일보",
    "date": "2027-01-02",
    "price": "",
    "status": "Presse",
@@ -146,6 +146,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BdWtxQ1gwenoyVXR0bkhlRldhZzhJZ09aR1JwMnR1ckxodEY3aDlHRjk1TTN2bTE5TzJfdTZZaW5lY25xLUVEM2pySm5oUQ?oc=5"
+  },
+  {
+   "id": "XETRA:ba9ac0a907",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSDNJSGZsd1o5dE5XZUFzaW5xYlRaRGdTSlFjbW1nN0hKXzl6QXV6dXRHTlA0b0cwcmI4eGRGLWdnY0R2aVc0T1k2TTROYlRF?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -2166,6 +2176,7 @@
   "XETRA:9216a6d9e8|Presse",
   "XETRA:997ad5ccb1|Presse",
   "XETRA:ae2d3766da|Presse",
+  "XETRA:ba9ac0a907|Presse",
   "XETRA:d07adb35b0|Presse",
   "XETRA:e4ac0c43c6|Presse"
  ]
