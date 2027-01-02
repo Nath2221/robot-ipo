@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T13:20:23.432062+00:00",
+ "updated": "2027-01-02T14:06:21.540799+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "20 résultats"
+  "Presse": "ERREUR : HTTPError"
  },
  "items": [
   {
