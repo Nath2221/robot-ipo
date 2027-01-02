@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:49:27.453138+00:00",
+ "updated": "2027-01-02T02:39:54.277072+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -266,6 +266,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+  },
+  {
+   "id": "KRX:ff5b52e71d",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "SK hynix Inc. (SKHY) stock price, news, quote and history - Yahoo Finance Singapore",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56aTdKOTFXNlJXQ20wc1ZkenpZYXVhRHF6V2xzYmwxbC1YdjBIVE42ZzJGY0h1U2kxSTdBSnlrOVB3X0JmY05BRl84b2NKYWRMa3c?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -2081,6 +2091,7 @@
   "KRX:eee1cbf38a|Presse",
   "KRX:f044155aec|Presse",
   "KRX:f0a4653221|Presse",
+  "KRX:ff5b52e71d|Presse",
   "LSE:1a01ca7710|Presse",
   "LSE:357a787d96|Presse",
   "LSE:3a968bae3c|Presse",
