@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T04:39:35.519772+00:00",
+ "updated": "2027-01-02T05:34:53.618852+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "22 résultats"
+  "Presse": "21 résultats"
  },
  "items": [
   {
@@ -61,7 +61,7 @@
    "id": "KRX:4ba99423c7",
    "exchange": "KRX",
    "ticker": "",
-   "name": "KOSPI Plunge Not a Bubble, But U.S. Market Bubble Probability Exceeds 70% - 조선일보",
+   "name": "Korean Stock Market Not a Bubble, U.S. Market Bubble Probability Over 70% - 조선일보",
    "date": "2027-01-02",
    "price": "",
    "status": "Presse",
