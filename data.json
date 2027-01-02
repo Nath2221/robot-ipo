@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:08:57.810390+00:00",
+ "updated": "2027-01-02T11:00:08.521753+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -76,6 +76,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5"
+  },
+  {
+   "id": "LSE:9d85627c89",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "London Stock Exchange Group (LSE:LSEG) Reported 17 IPOs Raising £1.3 Billion - Simply Wall St",
+   "date": "2027-01-02",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYU45azNqeDZZWnV6MDk2Z2dGR2lnbHBUb2E4NXpxSTlJbVlSN1JZZkRTc3BPa1ZWNFIwcThMVmswM1ljYnYyRUJfaExDdl9qdk1TdjRBRENjd1k2aUUzNXNjV3FsenQ1Y0pHdm52MC16ZHE0bl9ybUNQLS1RM2pZcFBtbjlqakhfYVZnSnZ0T2NaQ0l3LWRyTWRnbFBRRTBZSjBoMEs5eXhKOEVlSDdNS0xIa3gyaENFQ3JTQTE2a3pTOFlwUk5wNFZ4NllIMzJ4bnVxYUpFWl96dW1BLTR2QWMzMk9EMEJxc1daNlVTMEZGUmtTcmNN?oc=5"
   },
   {
    "id": "KRX:478d57b2f6",
@@ -2140,6 +2150,7 @@
   "LSE:82ebd90d36|Presse",
   "LSE:8e23d8bdc4|Presse",
   "LSE:98ff60c3c9|Presse",
+  "LSE:9d85627c89|Presse",
   "LSE:a43fdc1cc6|Presse",
   "LSE:af0de4d41b|Presse",
   "LSE:c2b1e2cfb0|Presse",
