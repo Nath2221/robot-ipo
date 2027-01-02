@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T00:37:41.648505+00:00",
+ "updated": "2027-01-02T01:49:27.453138+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "23 résultats"
+  "Presse": "22 résultats"
  },
  "items": [
   {
@@ -56,6 +56,16 @@
    "price": "",
    "status": "À venir",
    "fiche": {}
+  },
+  {
+   "id": "KRX:4ba99423c7",
+   "exchange": "KRX",
+   "ticker": "",
+   "name": "KOSPI Plunge Not a Bubble, But U.S. Market Bubble Probability Exceeds 70% - 조선일보",
+   "date": "2027-01-02",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5"
   },
   {
    "id": "KRX:478d57b2f6",
@@ -252,7 +262,7 @@
    "exchange": "XETRA",
    "ticker": "",
    "name": "META_TITLE_QUOTE - Yahoo Finance",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
@@ -2058,6 +2068,7 @@
   "KRX:4159bdc3be|Presse",
   "KRX:426edb72f4|Presse",
   "KRX:478d57b2f6|Presse",
+  "KRX:4ba99423c7|Presse",
   "KRX:5af3739be1|Presse",
   "KRX:61646d0853|Presse",
   "KRX:6a2ed85c17|Presse",
