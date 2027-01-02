@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T12:01:35.356451+00:00",
+ "updated": "2027-01-02T13:20:23.432062+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "19 résultats"
+  "Presse": "20 résultats"
  },
  "items": [
   {
@@ -96,6 +96,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSDNJSGZsd1o5dE5XZUFzaW5xYlRaRGdTSlFjbW1nN0hKXzl6QXV6dXRHTlA0b0cwcmI4eGRGLWdnY0R2aVc0T1k2TTROYlRF?oc=5"
+  },
+  {
+   "id": "XETRA:5edaaafecd",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "Investing in Applied Intuition | How to Buy Pre-IPO Shares - Securities.io",
+   "date": "2027-01-02",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXpRamdpU0ZKVm8zdVB0X3RfSXQxUmFNZDBNZTBQcGtYZjloUzNPRHJCSTlaSWgxbXBRZ2R0UnNia0NFNDhJTWVvSUdvQTZfbDhBdXU5QVB4aHFXYlE1cEJDOE41Q1JtRHVmMmFIYW51QmRDN3hZemIwVmNwaks3YmxqVjFuNnBpVDU4?oc=5"
   },
   {
    "id": "KRX:478d57b2f6",
@@ -316,6 +326,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56aTdKOTFXNlJXQ20wc1ZkenpZYXVhRHF6V2xzYmwxbC1YdjBIVE42ZzJGY0h1U2kxSTdBSnlrOVB3X0JmY05BRl84b2NKYWRMa3c?oc=5"
+  },
+  {
+   "id": "LSE:9e0edb3292",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "REG - UBS Asset Management Intertek Group Plc - Form 8.3 INTERTEK GROUP PLC - TradingView",
+   "date": "2026-12-31",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdKdWktY3VZYjJJcmZUSXFnSWt3LWpKNmx0bHBFSUxMQXpfTDk0WktVMXd6bFgwLUF1VnpLWU5CZVlOSzBJdUFnR2ZWOFlYaHJKWDlzNFA1LTV6cncyLVF0cm40Qk9lLUxPWG1nWDI0YTRtR1VCT2Q3akZJd2RtRTBxRjYtdk5LNzMxX2hDdjlPdWNOaFZXVW9iUmtkMHBpTkN3ZVAyVE1yZEowb01LeGQ5dkMtOVIwd3RYM05jelVtUzlSMmxiVWg3dHlaeDROcGFldDZ0QmtZc0NHUWkyVw?oc=5"
   },
   {
    "id": "LSE:af0de4d41b",
@@ -2162,6 +2182,7 @@
   "LSE:8e23d8bdc4|Presse",
   "LSE:98ff60c3c9|Presse",
   "LSE:9d85627c89|Presse",
+  "LSE:9e0edb3292|Presse",
   "LSE:a43fdc1cc6|Presse",
   "LSE:af0de4d41b|Presse",
   "LSE:c2b1e2cfb0|Presse",
@@ -2190,6 +2211,7 @@
   "XETRA:597921e3fe|Presse",
   "XETRA:5df386519d|Presse",
   "XETRA:5e34c89dbd|Presse",
+  "XETRA:5edaaafecd|Presse",
   "XETRA:62d1d2d520|Presse",
   "XETRA:62de6ebd2c|Presse",
   "XETRA:674ebb4855|Presse",
