@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T06:38:40.496605+00:00",
+ "updated": "2027-01-02T07:45:54.374962+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
   "Japon": "5 résultats",
-  "Presse": "21 résultats"
+  "Presse": "22 résultats"
  },
  "items": [
   {
@@ -68,6 +68,16 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5"
   },
   {
+   "id": "LSE:dd2ad3c028",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
+   "date": "2027-01-02",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5"
+  },
+  {
    "id": "KRX:478d57b2f6",
    "exchange": "KRX",
    "ticker": "",
@@ -126,6 +136,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sOHBRdGl2WEN2bG1wUG9sU1l5WTljb3dNZzBZLUxsRlp3d2VCWFhTUWh2MFN6NlBIRTR1ZXpjS3k1RGUzS2wySkNGam4yQ3VfZnBlWHg5U1BTRXEwZmppYlNkd3ctWF94S1BaQ0lHMndEeFVtckE?oc=5"
+  },
+  {
+   "id": "XETRA:809b719e04",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2027-01-01",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BdWtxQ1gwenoyVXR0bkhlRldhZzhJZ09aR1JwMnR1ckxodEY3aDlHRjk1TTN2bTE5TzJfdTZZaW5lY25xLUVEM2pySm5oUQ?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -2115,6 +2135,7 @@
   "LSE:c2b1e2cfb0|Presse",
   "LSE:d038e15304|Presse",
   "LSE:d43505c7ce|Presse",
+  "LSE:dd2ad3c028|Presse",
   "LSE:dec961fba4|Presse",
   "LSE:f66137187d|Presse",
   "LSE:fbbd6c7b48|Presse",
@@ -2140,6 +2161,7 @@
   "XETRA:62d1d2d520|Presse",
   "XETRA:62de6ebd2c|Presse",
   "XETRA:674ebb4855|Presse",
+  "XETRA:809b719e04|Presse",
   "XETRA:8b77fdd21c|Presse",
   "XETRA:9216a6d9e8|Presse",
   "XETRA:997ad5ccb1|Presse",
