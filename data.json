@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:00:08.521753+00:00",
+ "updated": "2027-01-02T11:30:57.506391+00:00",
  "sources": {
   "USA": "ERREUR : TimeoutError",
   "Chine": "8 résultats",
@@ -88,6 +88,16 @@
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYU45azNqeDZZWnV6MDk2Z2dGR2lnbHBUb2E4NXpxSTlJbVlSN1JZZkRTc3BPa1ZWNFIwcThMVmswM1ljYnYyRUJfaExDdl9qdk1TdjRBRENjd1k2aUUzNXNjV3FsenQ1Y0pHdm52MC16ZHE0bl9ybUNQLS1RM2pZcFBtbjlqakhfYVZnSnZ0T2NaQ0l3LWRyTWRnbFBRRTBZSjBoMEs5eXhKOEVlSDdNS0xIa3gyaENFQ3JTQTE2a3pTOFlwUk5wNFZ4NllIMzJ4bnVxYUpFWl96dW1BLTR2QWMzMk9EMEJxc1daNlVTMEZGUmtTcmNN?oc=5"
   },
   {
+   "id": "XETRA:ba9ac0a907",
+   "exchange": "XETRA",
+   "ticker": "",
+   "name": "META_TITLE_QUOTE - Yahoo Finance",
+   "date": "2027-01-02",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSDNJSGZsd1o5dE5XZUFzaW5xYlRaRGdTSlFjbW1nN0hKXzl6QXV6dXRHTlA0b0cwcmI4eGRGLWdnY0R2aVc0T1k2TTROYlRF?oc=5"
+  },
+  {
    "id": "KRX:478d57b2f6",
    "exchange": "KRX",
    "ticker": "",
@@ -156,16 +166,6 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BdWtxQ1gwenoyVXR0bkhlRldhZzhJZ09aR1JwMnR1ckxodEY3aDlHRjk1TTN2bTE5TzJfdTZZaW5lY25xLUVEM2pySm5oUQ?oc=5"
-  },
-  {
-   "id": "XETRA:ba9ac0a907",
-   "exchange": "XETRA",
-   "ticker": "",
-   "name": "META_TITLE_QUOTE - Yahoo Finance",
-   "date": "2027-01-01",
-   "price": "",
-   "status": "Presse",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSDNJSGZsd1o5dE5XZUFzaW5xYlRaRGdTSlFjbW1nN0hKXzl6QXV6dXRHTlA0b0cwcmI4eGRGLWdnY0R2aVc0T1k2TTROYlRF?oc=5"
   },
   {
    "id": "LSE:1a01ca7710",
@@ -506,6 +506,16 @@
    "price": "",
    "status": "Presse",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZG9tbnZXa0FGajkwUmNfNkZiLURNeklaTU5PRkEtQU55Q3BteVBySEZiNEZ5WFRad3c4dDZaUzBiRzl2REoySndKbjE0a0hraVE5UXMxNmhSWkx3bzRkaXlyNGZnNmFPSDc0blZnN0R2VFlabldUQUJTeGpaREtud0RrU0N2aktuUWtxaDZZMmEyVlhKRFdRWVZxdFc1ZHNlSHBMXzVqOEZGanhIUjAxenJXaHNSZXBPYi1WZ2hZZFluWlU?oc=5"
+  },
+  {
+   "id": "LSE:7518eb122d",
+   "exchange": "LSE",
+   "ticker": "",
+   "name": "REG - BlackRock Group Vesuvius plc - Form 8.3 - Vesuvius plc - TradingView",
+   "date": "2026-12-30",
+   "price": "",
+   "status": "Presse",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb3NIYUxCd2hlMkRjT0RSZExrT1pVbzJETnZHUnVoZm52SktqWFFtTHZTZllwV2VqcUZidlprRWF3a09LSURwN3VzRmgySlBwMV9lQVREelgyRENsc3ZDaFg1NDQtQ0pJMkFnNHFjMHE5MnZUQlE5em1RWHc1NjRVcU1lY0FWTzIyYjlJSkhpX1Y3dV8yc2ZzdjJVSktpall5LWgtV0ZwLWdpdmV4SEJiTnI5R3RXbDlJck5ua0h1UlZpZHJ3aDlueGxB?oc=5"
   },
   {
    "id": "XETRA:62d1d2d520",
@@ -2147,6 +2157,7 @@
   "LSE:3a968bae3c|Presse",
   "LSE:51af7d9ef0|Presse",
   "LSE:60daa2c4b3|Presse",
+  "LSE:7518eb122d|Presse",
   "LSE:82ebd90d36|Presse",
   "LSE:8e23d8bdc4|Presse",
   "LSE:98ff60c3c9|Presse",
